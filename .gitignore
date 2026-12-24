@@ -1,0 +1,7 @@
+__pycache__/
+*.img
+*.pkl
+*.db
+bitmap.bin
+upcase_apple.bin
+.DS_Store
